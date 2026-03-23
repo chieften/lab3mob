@@ -1,47 +1,41 @@
 package com.example.laba3mob
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.example.laba3mob.ui.theme.Laba3mobTheme
+import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 
-class MainActivity : ComponentActivity() {
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var recyclerView: RecyclerView
+    private lateinit var adapter: TipHelper
+    private lateinit var tipsList: List<Tip>
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            Laba3mobTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
-            }
+        setContentView(R.layout.activity_main)
+
+        recyclerView = findViewById(R.id.recyclerViewTips)
+        recyclerView.layoutManager = LinearLayoutManager(this)
+        recyclerView.isNestedScrollingEnabled = true
+
+        tipsList = TipsInfo.getTipsList(this)
+
+        adapter = TipHelper(tipsList) { tip ->
+            openDetailActivity(tip)
         }
+
+        recyclerView.adapter = adapter
     }
-}
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Laba3mobTheme {
-        Greeting("Android")
+    private fun openDetailActivity(tip: Tip) {
+        val intent = Intent(this, DetailActivity::class.java).apply {
+            putExtra("EXTRA_DAY", tip.day)
+            putExtra("EXTRA_TITLE", tip.title)
+            putExtra("EXTRA_DETAIL", tip.detail)
+            putExtra("EXTRA_IMAGE", tip.imageId)
+        }
+        startActivity(intent)
     }
 }

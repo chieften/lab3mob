@@ -1,3 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">laba3mob</string>
+    <string name="app_name">Programmer Tips</string>
+    <string name="main_title">Programmer Tips</string>
+    <string name="detail_toolbar_title">Details</string>
+    <string name="day_format">Day %d</string>
+    <string name="tip_image_desc">Tip image</string>
+
+    <string name="tip_1_title">IDE Mastery</string>
+    <string name="tip_1_desc">Learn 3 keyboard shortcuts. Saves hours over time.</string>
+    <string name="tip_1_detail">Efficiency starts with your tools. Today, identify three repetitive actions you do often, like duplicating lines or finding usages. Learn the specific keyboard shortcuts for them in your editor. Reducing mouse dependency keeps you in the flow state longer and saves hours over a year.</string>
+
+    <string name="tip_2_title">Git Commit Messages</string>
+    <string name="tip_2_desc">Write "why" not "what". Use format: feat: fix:</string>
+    <string name="tip_2_detail">Your future self and your teammates will thank you for clear history. Write commit messages that explain "why" a change was made, not just "what" changed. Use a conventional format like "feat: add login button" instead of vague terms. This makes debugging and reverting changes much easier later.</string>
+
+    <string name="tip_3_title">Variable Naming</string>
+    <string name="tip_3_desc">Use clear names: daysUntilExpiration not d.</string>
+    <string name="tip_3_detail">Avoid single-letter names like `x` or `data` unless they are simple loop counters. Use descriptive names like `daysUntilExpiration`. Clear naming reduces the cognitive load required to understand the logic and prevents bugs caused by confusion.</string>
+
+    <string name="tip_4_title">Rubber Duck Debugging</string>
+    <string name="tip_4_desc">Explain code aloud — solution often appears.</string>
+    <string name="tip_4_detail">When you are stuck on a bug, stop typing and start talking. Explain your code line-by-line to an inanimate object or a colleague. The act of verbalizing forces your brain to structure thoughts logically, often revealing the solution without writing a single new line of code.</string>
+
+    <string name="tip_5_title">Eye Care</string>
+    <string name="tip_5_desc">20-20-20 rule: every 20 min look 20 feet for 20 sec.</string>
+    <string name="tip_5_detail">Programming requires intense focus, which leads to eye strain. Follow the 20-20-20 rule: every 20 minutes, look at something 20 feet away for at least 20 seconds. Also, consider using a blue light filter on your screen during evening hours to improve your sleep quality.</string>
+
+    <string name="tip_6_title">Official Documentation</string>
+    <string name="tip_6_desc">Read official docs, not just Stack Overflow.</string>
+    <string name="tip_6_detail">Tutorials are great, but they can become outdated. Today, spend 15 minutes reading the official documentation for a library you use often. Official docs provide the most accurate information about methods and deprecated features, saving you from relying on potentially incorrect forum answers.</string>
+
+    <string name="tip_7_title">Digital Detox</string>
+    <string name="tip_7_desc">Take a day off from code. Rest is part of work.</string>
+    <string name="tip_7_detail">Take a full day off from coding, reading tech news, or watching tutorials. Engage in offline hobbies. Your brain needs rest to consolidate learning and return to problems with fresh perspective and creativity. Rest is part of a programmer\'s work.</string>
+
+    <string name="tip_8_title">Unit Testing</string>
+    <string name="tip_8_desc">Write a test for critical function. Check edge cases.</string>
+    <string name="tip_8_detail">Write one unit test for a function you created recently that handles critical logic. Think about edge cases, like null inputs. Having tests gives you confidence to change code later without fear of breaking existing functionality silently.</string>
+
+    <string name="tip_9_title">Refactoring</string>
+    <string name="tip_9_desc">Improve old code without changing behavior. Details matter.</string>
+    <string name="tip_9_detail">Code never stays perfect forever. Choose a small module that works but looks messy. Improve its structure without changing its external behavior. Regular small refactoring prevents technical debt from accumulating into an unmanageable mess.</string>
+
+    <string name="tip_10_title">Constructive Code Review</string>
+    <string name="tip_10_desc">Critique code, not person. Suggest, don\'t demand.</string>
+    <string name="tip_10_detail">When reviewing a colleague\'s code, be kind and specific. Instead of saying "this is wrong," ask "what was the reasoning behind this approach?". Critique the code, not the person, and suggest improvements rather than demanding changes.</string>
+
+    <string name="tip_11_title">Command Line Power</string>
+    <string name="tip_11_desc">Learn a new terminal command. Create aliases.</string>
+    <string name="tip_11_detail">The terminal is faster than GUI for many tasks. Learn one new command-line tool or create an alias for a long command you type often. Mastering the shell gives you superpowers for automation and server management.</string>
+
+    <string name="tip_12_title">Security Hygiene</string>
+    <string name="tip_12_desc">Never commit passwords. Use environment variables.</string>
+    <string name="tip_12_detail">Security leaks often happen by accident. Never commit API keys or secrets directly to your repository. Use environment variables. Always check your `.gitignore` file to ensure confidential files are excluded before pushing code.</string>
+
+    <string name="tip_13_title">Focus Management</string>
+    <string name="tip_13_desc">Pomodoro: 25 min work, 5 min break.</string>
+    <string name="tip_13_detail">Try the Pomodoro technique: set a timer for 25 minutes of deep work with no distractions, followed by a 5-minute break. During the work session, close email and chat notifications. This trains your brain to maintain high concentration levels.</string>
+
+    <string name="tip_14_title">Planning Before Coding</string>
+    <string name="tip_14_desc">Write pseudocode first. Plan saves time.</string>
+    <string name="tip_14_detail">Before writing implementation, spend 10 minutes writing down the logic in plain language or pseudocode. Outline the inputs, outputs, and main steps. This blueprint acts as a map, preventing you from getting lost in complex logic during implementation.</string>
+
+    <string name="tip_15_title">Algorithmic Thinking</string>
+    <string name="tip_15_desc">Solve LeetCode problem. Understand time complexity.</string>
+    <string name="tip_15_detail">Solve one small algorithmic challenge on platforms like LeetCode or Codewars today. Focus not just on solving it, but on understanding the time and space complexity. This practice sharpens your problem-solving skills for real-world scenarios.</string>
+
+    <string name="tip_16_title">Physical Ergonomics</string>
+    <string name="tip_16_desc">Screen at eye level. Feet on floor. Save your back.</string>
+    <string name="tip_16_detail">Check your workstation setup today. Your screen should be at eye level to avoid neck strain. Invest in a good chair or keyboard if possible. Preventing physical pain is easier than treating chronic injuries later.</string>
+
+    <string name="tip_17_title">Reading Open Source</string>
+    <string name="tip_17_desc">Study GitHub projects. Learn new patterns.</string>
+    <string name="tip_17_detail">Spend 15 minutes browsing the source code of a popular open-source project you admire. Look at how they structure folders and handle errors. This exposes you to industry standards and patterns you might not encounter in your daily work.</string>
+
+    <string name="tip_18_title">Using Debuggers</string>
+    <string name="tip_18_desc">Use debugger not print. Breakpoints are faster.</string>
+    <string name="tip_18_detail">Today, try to use the built-in debugger in your IDE instead of `print` debugging. Set breakpoints, step through code line by line, and inspect variable values in real-time. Mastering the debugger allows you to understand the flow of execution much faster.</string>
+
+    <string name="tip_19_title">Career Growth</string>
+    <string name="tip_19_desc">Update LinkedIn and CV. Add new skills.</string>
+    <string name="tip_19_detail">Take time today to update your LinkedIn profile or CV. Add any new technologies, projects, or certifications you acquired recently. Even if you aren\'t looking for a job, keeping your profile current helps recruiters find you.</string>
+
+    <string name="tip_20_title">Function Simplicity</string>
+    <string name="tip_20_desc">Functions under 30 lines. One thing, done well.</string>
+    <string name="tip_20_detail">Review a function you wrote recently. If it exceeds 20-30 lines, consider splitting it. Extract logical blocks into separate helper functions with clear names. Smaller functions are easier to test, read, and reuse.</string>
+
+    <string name="tip_21_title">Browser DevTools</string>
+    <string name="tip_21_desc">Explore DevTools: Network, Console, Elements.</string>
+    <string name="tip_21_detail">Explore the "Network" tab to see how your app loads resources. Check the "Console" for warnings. Understanding these tools helps you identify performance bottlenecks and layout issues quickly.</string>
+
+    <string name="tip_22_title">Asking for Help</string>
+    <string name="tip_22_desc">Show what you tried and error. Context matters.</string>
+    <string name="tip_22_detail">When seeking help, provide context: what are you trying to achieve, what have you tried, and what error did you get? Include code snippets. A well-structured question shows respect for others\' time and increases your chances of getting a solution.</string>
+
+    <string name="tip_23_title">Hydration and Health</string>
+    <string name="tip_23_desc">Keep water at desk. Dehydration reduces focus.</string>
+    <string name="tip_23_detail">Keep a water bottle near your desk and set a reminder to drink regularly. Dehydration leads to fatigue and reduced cognitive function. Taking care of your physical health directly impacts the quality of code you produce.</string>
+
+    <string name="tip_24_title">DRY Principle</string>
+    <string name="tip_24_desc">Don\'t repeat code. Extract functions. No over-engineering.</string>
+    <string name="tip_24_detail">If you notice similar code patterns in two or more places, abstract them. Create a shared function to handle the logic. However, avoid over-engineering; only refactor when duplication becomes a maintenance burden.</string>
+
+    <string name="tip_25_title">Continuous Learning</string>
+    <string name="tip_25_desc">Watch tech talk or article. Leave comfort zone.</string>
+    <string name="tip_25_detail">Watch one tech talk, read an article, or listen to a programming podcast episode today. Choose a topic slightly outside your comfort zone. Staying curious keeps your skills relevant and inspires new ideas for your projects.</string>
+
+    <string name="tip_26_title">Task Breakdown</string>
+    <string name="tip_26_desc">Break big tasks into hours. Small steps easier.</string>
+    <string name="tip_26_detail">Before starting a big task, break it down into small, achievable steps. Each step should take no more than an hour to complete. Checking off small items gives a sense of progress and momentum, making the big goal feel reachable.</string>
+
+    <string name="tip_27_title">Dependency Management</string>
+    <string name="tip_27_desc">Check library updates. Old = vulnerabilities.</string>
+    <string name="tip_27_detail">Outdated libraries can contain security vulnerabilities. Run a check on your project dependencies for updates today. Keeping dependencies fresh ensures your app remains secure and performant.</string>
+
+    <string name="tip_28_title">Impostor Syndrome</string>
+    <string name="tip_28_desc">Seniors Google syntax too. You\'re growing — it\'s normal.</string>
+    <string name="tip_28_detail">Feeling inadequate is common in this industry. Remember that even senior engineers Google basic syntax sometimes. It means you are challenging yourself and growing. Be kind to yourself and acknowledge the progress you have made.</string>
+
+    <string name="tip_29_title">Sharing Knowledge</string>
+    <string name="tip_29_desc">Write about what you learned. Teaching teaches you.</string>
+    <string name="tip_29_detail">Write a short note, a blog post, or a tweet about something you learned this week. Explain a concept simply. Sharing solidifies your understanding and helps others in the community who might be stuck on the same issue.</string>
+
+    <string name="tip_30_title">Reflection and Celebration</string>
+    <string name="tip_30_desc">Review month progress. Celebrate your wins!</string>
+    <string name="tip_30_detail">Review your progress over the last month. Which tips did you apply successfully? Celebrate your consistency, as small daily actions lead to massive long-term results. Keep going!</string>
 </resources>
